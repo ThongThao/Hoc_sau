@@ -1,0 +1,21 @@
+{
+    "best_lstm": {
+        "lr": 0.001,
+        "dropout": 0.5,
+        "batch_size": 8,
+        "test_accuracy": 0.7247638451565105,
+        "test_precision": 0.6848399044143167,
+        "test_recall": 0.690847357094515,
+        "test_f1": 0.6874714073979891
+    },
+    "best_distilbert": {
+        "lr": 5e-05,
+        "dropout": 0.5,
+        "batch_size": 8,
+        "test_accuracy": 0.7575476940174106,
+        "test_precision": 0.7208058172434164,
+        "test_recall": 0.7250195020899397,
+        "test_f1": 0.7227802019945746
+    },
+    "winner": "distilbert"
+}

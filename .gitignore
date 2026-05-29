@@ -1,0 +1,29 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+
+# Models and checkpoints (Chặn toàn bộ file mô hình nặng >100MB)
+result/lstm/*.pt
+result/distilbert/*.pt
+result/lstm/*.pkl
+
+
+# Loại bỏ các file kết quả trung gian khác
+result/*.pt
+result/*.pkl
+
+
